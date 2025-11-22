@@ -1,0 +1,50 @@
+[
+  {
+    "config_name": "api_xgxt_checkin",
+    "success": false,
+    "status_code": 401,
+    "data": null,
+    "error": "HTTP 401: {'result': None, 'targetUrl': None, 'success': False, 'error': {'code': 0, 'message': 'Current user did not login to the application!', 'details': None, 'validationErrors': None}, 'unAuthorizedRequest': True, '__abp': True}",
+    "headers": null,
+    "cookies": null,
+    "response_time": 2.1719295978546143,
+    "url": "https://xgxt.sharegoo.cn/api/services/app/Asset/CheckIn",
+    "timestamp": "2025-11-22T18:59:00.131767",
+    "retry_count": 2
+  },
+  {
+    "config_name": "example_get_request",
+    "success": true,
+    "status_code": 200,
+    "data": {
+      "args": {
+        "foo": "bar",
+        "test": "value"
+      },
+      "headers": {
+        "Accept": "*/*",
+        "Accept-Encoding": "gzip, deflate",
+        "Host": "httpbin.org",
+        "User-Agent": "Netx/1.0",
+        "X-Amzn-Trace-Id": "Root=1-69219772-3374eeae5a5ce9e56a81d1bb"
+      },
+      "origin": "112.123.238.186",
+      "url": "https://httpbin.org/get?test=value&foo=bar"
+    },
+    "error": null,
+    "headers": {
+      "Date": "Sat, 22 Nov 2025 10:59:01 GMT",
+      "Content-Type": "application/json",
+      "Content-Length": "356",
+      "Connection": "keep-alive",
+      "Server": "gunicorn/19.9.0",
+      "Access-Control-Allow-Origin": "*",
+      "Access-Control-Allow-Credentials": "true"
+    },
+    "cookies": {},
+    "response_time": 3.5287230014801025,
+    "url": "https://httpbin.org/get?test=value&foo=bar",
+    "timestamp": "2025-11-22T18:59:01.491432",
+    "retry_count": 0
+  }
+]

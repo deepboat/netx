@@ -1,0 +1,7 @@
+{
+  "name": "disabled_request",
+  "enabled": false,
+  "method": "GET",
+  "url": "https://example.com/api",
+  "timeout": 5
+}

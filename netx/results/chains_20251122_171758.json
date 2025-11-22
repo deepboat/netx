@@ -1,0 +1,32 @@
+[
+  {
+    "chain_name": "test_httpbin_chain",
+    "success": true,
+    "steps": [
+      {
+        "step_name": "post_data",
+        "success": true,
+        "status_code": 200,
+        "extracted_vars": {
+          "posted_username": "testuser",
+          "origin_ip": "112.123.238.186"
+        },
+        "skipped": false,
+        "skip_reason": null,
+        "response_time": 2.782216787338257
+      },
+      {
+        "step_name": "get_with_params",
+        "success": true,
+        "status_code": 200,
+        "extracted_vars": {},
+        "skipped": false,
+        "skip_reason": null,
+        "response_time": 1.0938184261322021
+      }
+    ],
+    "total_time": 3.8763813972473145,
+    "error": null,
+    "timestamp": "2025-11-22T17:17:58.674334"
+  }
+]

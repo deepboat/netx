@@ -1,0 +1,29 @@
+[
+  {
+    "chain_name": "xgxt_login_chain",
+    "success": false,
+    "steps": [
+      {
+        "step_name": "reflashToken",
+        "success": true,
+        "status_code": 200,
+        "extracted_vars": {},
+        "skipped": false,
+        "skip_reason": null,
+        "response_time": 0.07030439376831055
+      },
+      {
+        "step_name": "checkIn",
+        "success": false,
+        "status_code": 401,
+        "extracted_vars": {},
+        "skipped": false,
+        "skip_reason": null,
+        "response_time": 2.087597370147705
+      }
+    ],
+    "total_time": 2.1649019718170166,
+    "error": "步骤 'checkIn' 失败: HTTP 401: {'result': None, 'targetUrl': None, 'success': False, 'error': {'code': 0, 'message': 'Current user did not login to the application!', 'details': None, 'validationErrors': None}, 'unAuthorizedRequest': True, '__abp': True}",
+    "timestamp": "2025-11-22T19:03:24.101501"
+  }
+]

@@ -1,0 +1,15 @@
+[
+  {
+    "config_name": "api_xgxt_checkin",
+    "success": false,
+    "status_code": 401,
+    "data": null,
+    "error": "HTTP 401: {'result': None, 'targetUrl': None, 'success': False, 'error': {'code': 0, 'message': 'Current user did not login to the application!', 'details': None, 'validationErrors': None}, 'unAuthorizedRequest': True, '__abp': True}",
+    "headers": null,
+    "cookies": null,
+    "response_time": 2.2057700157165527,
+    "url": "https://xgxt.sharegoo.cn/api/services/app/Asset/CheckIn",
+    "timestamp": "2025-11-22T17:17:14.551702",
+    "retry_count": 2
+  }
+]

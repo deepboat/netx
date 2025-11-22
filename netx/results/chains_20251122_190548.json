@@ -1,0 +1,31 @@
+[
+  {
+    "chain_name": "xgxt_login_chain",
+    "success": false,
+    "steps": [
+      {
+        "step_name": "reflashToken",
+        "success": true,
+        "status_code": 200,
+        "extracted_vars": {
+          "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9uYW1laWRlbnRpZmllciI6IjY4NDA5IiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZSI6IjM5MzciLCJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9lbWFpbGFkZHJlc3MiOiJ3bzBPd29EQUFBYlZNcFE3bnBBZFdHaEdWb3ZJbVN0d0BzaGFyZWdvby5jbiIsIkFzcE5ldC5JZGVudGl0eS5TZWN1cml0eVN0YW1wIjoiQ0xSTTNGTkkyRUIzR0VJTklKSVFPRUZJRExTNldQNEkiLCJodHRwOi8vd3d3LmFzcG5ldGJvaWxlcnBsYXRlLmNvbS9pZGVudGl0eS9jbGFpbXMvdGVuYW50SWQiOiIxMTUiLCJzdWIiOiI2ODQwOSIsImp0aSI6ImFiZTAxMjQxLTkzODgtNDkzZC1hYmIyLTY0YjcyM2Q0MWUxZSIsImlhdCI6MTc2MzgwNzc0NSwibmJmIjoxNzYzODA3NzQ1LCJleHAiOjE3NjQ0MTQzNDUsImlzcyI6IlNGQSIsImF1ZCI6IlNGQSJ9.OPtyfMecVAYD-_WhReyKXn5ESIvoHX5Vv247bEIVNFo"
+        },
+        "skipped": false,
+        "skip_reason": null,
+        "response_time": 0.06772470474243164
+      },
+      {
+        "step_name": "checkIn",
+        "success": false,
+        "status_code": 500,
+        "extracted_vars": {},
+        "skipped": false,
+        "skip_reason": null,
+        "response_time": 2.222874879837036
+      }
+    ],
+    "total_time": 2.2905995845794678,
+    "error": "步骤 'checkIn' 失败: HTTP 500: {'result': None, 'targetUrl': None, 'success': False, 'error': {'code': 0, 'message': '不可重复签到', 'details': None, 'validationErrors': None}, 'unAuthorizedRequest': False, '__abp': True}",
+    "timestamp": "2025-11-22T19:05:48.001504"
+  }
+]

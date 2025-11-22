@@ -1,0 +1,59 @@
+[
+  {
+    "chain_name": "test_httpbin_chain",
+    "success": true,
+    "steps": [
+      {
+        "step_name": "post_data",
+        "success": true,
+        "status_code": 200,
+        "extracted_vars": {
+          "posted_username": "testuser",
+          "origin_ip": "112.123.238.186"
+        },
+        "skipped": false,
+        "skip_reason": null,
+        "response_time": 6.771350383758545
+      },
+      {
+        "step_name": "get_with_params",
+        "success": true,
+        "status_code": 200,
+        "extracted_vars": {},
+        "skipped": false,
+        "skip_reason": null,
+        "response_time": 9.64490532875061
+      }
+    ],
+    "total_time": 16.42245364189148,
+    "error": null,
+    "timestamp": "2025-11-22T19:00:49.876765"
+  },
+  {
+    "chain_name": "xgxt_login_chain",
+    "success": false,
+    "steps": [
+      {
+        "step_name": "reflashToken",
+        "success": true,
+        "status_code": 200,
+        "extracted_vars": {},
+        "skipped": false,
+        "skip_reason": null,
+        "response_time": 0.10667014122009277
+      },
+      {
+        "step_name": "checkIn",
+        "success": false,
+        "status_code": 401,
+        "extracted_vars": {},
+        "skipped": false,
+        "skip_reason": null,
+        "response_time": 2.1114368438720703
+      }
+    ],
+    "total_time": 2.229092597961426,
+    "error": "步骤 'checkIn' 失败: HTTP 401: {'result': None, 'targetUrl': None, 'success': False, 'error': {'code': 0, 'message': 'Current user did not login to the application!', 'details': None, 'validationErrors': None}, 'unAuthorizedRequest': True, '__abp': True}",
+    "timestamp": "2025-11-22T19:00:52.106862"
+  }
+]

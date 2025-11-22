@@ -1,0 +1,50 @@
+[
+  {
+    "chain_name": "test_httpbin_chain",
+    "success": true,
+    "steps": [
+      {
+        "step_name": "post_data",
+        "success": true,
+        "status_code": 200,
+        "extracted_vars": {
+          "posted_username": "testuser",
+          "origin_ip": "112.123.238.186"
+        },
+        "skipped": false,
+        "skip_reason": null,
+        "response_time": 2.280421495437622
+      },
+      {
+        "step_name": "get_with_params",
+        "success": true,
+        "status_code": 200,
+        "extracted_vars": {},
+        "skipped": false,
+        "skip_reason": null,
+        "response_time": 1.642587423324585
+      }
+    ],
+    "total_time": 3.9240245819091797,
+    "error": null,
+    "timestamp": "2025-11-22T17:38:13.873286"
+  },
+  {
+    "chain_name": "xgxt_login_chain",
+    "success": false,
+    "steps": [
+      {
+        "step_name": "login",
+        "success": false,
+        "status_code": null,
+        "extracted_vars": {},
+        "skipped": false,
+        "skip_reason": null,
+        "response_time": 3.228853940963745
+      }
+    ],
+    "total_time": 3.2290139198303223,
+    "error": "步骤 'login' 失败: Cannot connect to host api.example.com:443 ssl:default [getaddrinfo failed]",
+    "timestamp": "2025-11-22T17:38:17.105342"
+  }
+]

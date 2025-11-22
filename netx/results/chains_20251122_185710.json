@@ -1,0 +1,50 @@
+[
+  {
+    "chain_name": "test_httpbin_chain",
+    "success": true,
+    "steps": [
+      {
+        "step_name": "post_data",
+        "success": true,
+        "status_code": 200,
+        "extracted_vars": {
+          "posted_username": "testuser",
+          "origin_ip": "112.123.238.186"
+        },
+        "skipped": false,
+        "skip_reason": null,
+        "response_time": 5.251240968704224
+      },
+      {
+        "step_name": "get_with_params",
+        "success": true,
+        "status_code": 200,
+        "extracted_vars": {},
+        "skipped": false,
+        "skip_reason": null,
+        "response_time": 1.8293638229370117
+      }
+    ],
+    "total_time": 7.087688446044922,
+    "error": null,
+    "timestamp": "2025-11-22T18:57:07.315801"
+  },
+  {
+    "chain_name": "xgxt_login_chain",
+    "success": false,
+    "steps": [
+      {
+        "step_name": "reflashToken",
+        "success": false,
+        "status_code": 400,
+        "extracted_vars": {},
+        "skipped": false,
+        "skip_reason": null,
+        "response_time": 3.21758770942688
+      }
+    ],
+    "total_time": 3.2250328063964844,
+    "error": "步骤 'reflashToken' 失败: HTTP 400: {'result': None, 'targetUrl': None, 'success': False, 'error': {'code': 0, 'message': 'Your request is not valid!', 'details': 'The following errors were detected during validation.\\r\\n - Error converting value \"{Id}\" to type \\'System.Int64\\'. Path \\'userId\\', line 1, position 17.\\r\\n', 'validationErrors': [{'message': 'Error converting value \"{Id}\" to type \\'System.Int64\\'. Path \\'userId\\', line 1, position 17.', 'members': ['userId']}]}, 'unAuthorizedRequest': False, '__abp': True}",
+    "timestamp": "2025-11-22T18:57:10.542828"
+  }
+]

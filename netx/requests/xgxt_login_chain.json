@@ -1,0 +1,48 @@
+{
+  "name": "xgxt_login_chain",
+  "enabled": true,
+  "continue_on_failure": false,
+  "description": "在刷新token，再用token获取用户信息",
+  "steps": [
+
+    {
+      "name": "reflashToken",
+      "enabled": true,
+      "request": {
+        "name": "reflashToken_request",
+        "url": "https://xgxt.sharegoo.cn/api/TokenAuth/ReflashToken",
+        "method": "POST",
+        "headers": {
+          "Authorization": "Bearer undefined"
+        },
+        "json_data": {
+          "userId": "68409",
+          "lastToken": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9uYW1laWRlbnRpZmllciI6IjY4NDA5IiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZSI6IjM5MzciLCJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9lbWFpbGFkZHJlc3MiOiJ3bzBPd29EQUFBYlZNcFE3bnBBZFdHaEdWb3ZJbVN0d0BzaGFyZWdvby5jbiIsIkFzcE5ldC5JZGVudGl0eS5TZWN1cml0eVN0YW1wIjoiQ0xSTTNGTkkyRUIzR0VJTklKSVFPRUZJRExTNldQNEkiLCJodHRwOi8vd3d3LmFzcG5ldGJvaWxlcnBsYXRlLmNvbS9pZGVudGl0eS9jbGFpbXMvdGVuYW50SWQiOiIxMTUiLCJzdWIiOiI2ODQwOSIsImp0aSI6IjZmNWY5ZDQzLWMxYTgtNDg3My05ZjczLWMyOWM5MDllZjg2OCIsImlhdCI6MTc2MjI1NDg3NSwibmJmIjoxNzYyMjU0ODc1LCJleHAiOjE3NjI4NjE0NzUsImlzcyI6IlNGQSIsImF1ZCI6IlNGQSJ9.fMU1dAWH7nUEgONuOG2N06QegAwZPQ4dlXOYQq2To8o"
+        },
+        "timeout": 10
+      },
+      "extract": {
+        "token": "result.accessToken"
+      }
+    },
+    {
+      "name": "checkIn",
+      "enabled": true,
+      "request": {
+        "name": "checkIn_request",
+        "url": "https://xgxt.sharegoo.cn/api/services/app/Asset/CheckIn",
+        "method": "POST",
+        "enabled": true,
+        "headers": {
+            "Referer": "http://xgxt.sharegoo.cn/",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36 NetType/WIFI MicroMessenger/7.0.20.1781(0x6700143B) WindowsWechat(0x63090a13) UnifiedPCWindowsWechat(0xf2541212) XWEB/16815 Flue",
+            "Content-Type": "application/json; charset=utf-8",
+            "Authorization": "Bearer {token}"
+        },
+      "timeout": 10,
+      "max_retries": 2
+      },
+      "extract": {}
+    }
+  ]
+}
